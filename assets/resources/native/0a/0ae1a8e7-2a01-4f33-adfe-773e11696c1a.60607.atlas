@@ -1,0 +1,27 @@
+
+monster10.png
+size: 258,143
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 2, 2
+  size: 139, 220
+  orig: 143, 220
+  offset: 0, 0
+  index: -1
+hand01
+  rotate: false
+  xy: 224, 28
+  size: 31, 55
+  orig: 31, 56
+  offset: 0, 1
+  index: -1
+hand02
+  rotate: true
+  xy: 224, 85
+  size: 56, 32
+  orig: 56, 34
+  offset: 0, 1
+  index: -1

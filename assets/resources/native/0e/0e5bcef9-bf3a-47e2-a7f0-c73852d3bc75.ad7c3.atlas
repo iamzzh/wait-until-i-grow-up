@@ -1,0 +1,48 @@
+
+monster11.png
+size: 450,179
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 361, 10
+  size: 82, 87
+  orig: 84, 87
+  offset: 1, 0
+  index: -1
+ear01
+  rotate: false
+  xy: 361, 94
+  size: 83, 83
+  orig: 83, 83
+  offset: 0, 0
+  index: -1
+ear02
+  rotate: false
+  xy: 249, 11
+  size: 72, 70
+  orig: 72, 70
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 249, 83
+  size: 110, 94
+  orig: 111, 94
+  offset: 1, 0
+  index: -1
+tail
+  rotate: true
+  xy: 323, 47
+  size: 34, 32
+  orig: 34, 32
+  offset: 0, 0
+  index: -1
+tail02
+  rotate: true
+  xy: 2, 2
+  size: 175, 245
+  orig: 175, 246
+  offset: 0, 1
+  index: -1

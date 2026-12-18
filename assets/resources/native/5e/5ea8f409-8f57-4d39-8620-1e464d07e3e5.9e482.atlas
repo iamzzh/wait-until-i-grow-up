@@ -1,0 +1,48 @@
+
+sanxiang.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+equipment
+  rotate: false
+  xy: 4, 4
+  size: 316, 320
+  orig: 316, 320
+  offset: 0, 0
+  index: -1
+beam
+  rotate: false
+  xy: 328, 4
+  size: 56, 192
+  orig: 56, 192
+  offset: 0, 0
+  index: -1
+halo
+  rotate: false
+  xy: 4, 332
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+ring
+  rotate: false
+  xy: 140, 332
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+swirl
+  rotate: false
+  xy: 276, 332
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+star
+  rotate: false
+  xy: 380, 332
+  size: 24, 24
+  orig: 24, 24
+  offset: 0, 0
+  index: -1

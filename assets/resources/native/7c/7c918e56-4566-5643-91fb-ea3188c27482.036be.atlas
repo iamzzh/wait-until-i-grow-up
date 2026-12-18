@@ -1,0 +1,41 @@
+
+lightning.png
+size: 1024,1280
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+summon
+  rotate: false
+  xy: 4, 4
+  size: 427, 1012
+  orig: 427, 1012
+  offset: 0, 0
+  index: -1
+charge
+  rotate: false
+  xy: 516, 4
+  size: 504, 355
+  orig: 504, 355
+  offset: 0, 0
+  index: -1
+impact
+  rotate: false
+  xy: 516, 420
+  size: 405, 350
+  orig: 405, 350
+  offset: 0, 0
+  index: -1
+ground
+  rotate: false
+  xy: 516, 790
+  size: 463, 230
+  orig: 463, 230
+  offset: 0, 0
+  index: -1
+lance
+  rotate: false
+  xy: 516, 1040
+  size: 504, 143
+  orig: 504, 143
+  offset: 0, 0
+  index: -1

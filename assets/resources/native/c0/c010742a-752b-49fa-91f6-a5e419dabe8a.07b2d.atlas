@@ -1,0 +1,13 @@
+
+ember223_scene.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+scene
+  rotate: false
+  xy: 4,4
+  size: 558,384
+  orig: 558,384
+  offset: 0,0
+  index: -1

@@ -1,0 +1,41 @@
+
+monster33.png
+size: 823,249
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 2, 2
+  size: 245, 315
+  orig: 245, 315
+  offset: 0, 0
+  index: -1
+hand01
+  rotate: false
+  xy: 503, 40
+  size: 124, 207
+  orig: 125, 207
+  offset: 1, 0
+  index: -1
+hand02
+  rotate: false
+  xy: 629, 103
+  size: 150, 144
+  orig: 150, 145
+  offset: 0, 0
+  index: -1
+wing01
+  rotate: true
+  xy: 319, 10
+  size: 237, 182
+  orig: 237, 182
+  offset: 0, 0
+  index: -1
+wing02
+  rotate: true
+  xy: 629, 16
+  size: 85, 192
+  orig: 85, 192
+  offset: 0, 0
+  index: -1

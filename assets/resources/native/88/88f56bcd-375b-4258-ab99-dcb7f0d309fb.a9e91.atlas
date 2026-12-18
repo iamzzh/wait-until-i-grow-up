@@ -1,0 +1,62 @@
+
+monster37.png
+size: 431,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 257, 2
+  size: 51, 72
+  orig: 51, 72
+  offset: 0, 0
+  index: -1
+chest
+  rotate: true
+  xy: 385, 55
+  size: 46, 36
+  orig: 47, 36
+  offset: 0, 0
+  index: -1
+ear01
+  rotate: false
+  xy: 2, 4
+  size: 98, 122
+  orig: 98, 122
+  offset: 0, 0
+  index: -1
+ear02
+  rotate: true
+  xy: 257, 55
+  size: 71, 126
+  orig: 71, 126
+  offset: 0, 0
+  index: -1
+hand01
+  rotate: true
+  xy: 386, 21
+  size: 32, 38
+  orig: 32, 38
+  offset: 0, 0
+  index: -1
+hand02
+  rotate: true
+  xy: 386, 103
+  size: 23, 43
+  orig: 23, 45
+  offset: 0, 1
+  index: -1
+head
+  rotate: true
+  xy: 102, 7
+  size: 119, 153
+  orig: 119, 153
+  offset: 0, 0
+  index: -1
+tail
+  rotate: false
+  xy: 331, 4
+  size: 53, 49
+  orig: 53, 50
+  offset: 0, 1
+  index: -1

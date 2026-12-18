@@ -1,0 +1,48 @@
+
+monster24.png
+size: 832,443
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 2, 4
+  size: 437, 446
+  orig: 488, 446
+  offset: 46, 0
+  index: -1
+piece01
+  rotate: false
+  xy: 683, 186
+  size: 119, 73
+  orig: 119, 73
+  offset: 0, 0
+  index: -1
+piece02
+  rotate: false
+  xy: 683, 147
+  size: 95, 37
+  orig: 95, 37
+  offset: 0, 0
+  index: -1
+piece03
+  rotate: false
+  xy: 450, 138
+  size: 231, 303
+  orig: 266, 324
+  offset: 35, 0
+  index: -1
+piece04
+  rotate: true
+  xy: 450, 2
+  size: 134, 269
+  orig: 135, 269
+  offset: 0, 0
+  index: -1
+piece05
+  rotate: true
+  xy: 683, 261
+  size: 180, 147
+  orig: 181, 149
+  offset: 0, 0
+  index: -1

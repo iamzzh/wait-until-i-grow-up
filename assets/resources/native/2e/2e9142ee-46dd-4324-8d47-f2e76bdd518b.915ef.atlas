@@ -1,0 +1,111 @@
+
+monster35.png
+size: 140,665
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 83, 137
+  size: 63, 49
+  orig: 63, 49
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 2, 411
+  size: 185, 128
+  orig: 185, 128
+  offset: 0, 0
+  index: -1
+head-light01
+  rotate: false
+  xy: 98, 278
+  size: 40, 44
+  orig: 156, 67
+  offset: 114, 20
+  index: -1
+head-light02
+  rotate: false
+  xy: 85, 202
+  size: 51, 60
+  orig: 156, 67
+  offset: 103, 4
+  index: -1
+head-light03
+  rotate: false
+  xy: 2, 346
+  size: 107, 63
+  orig: 156, 67
+  offset: 47, 3
+  index: -1
+head-light04
+  rotate: false
+  xy: 2, 598
+  size: 134, 65
+  orig: 156, 67
+  offset: 1, 1
+  index: -1
+head-light05
+  rotate: true
+  xy: 73, 7
+  size: 60, 61
+  orig: 156, 67
+  offset: 1, 1
+  index: -1
+head-ring
+  rotate: true
+  xy: 2, 2
+  size: 68, 69
+  orig: 70, 69
+  offset: 1, 0
+  index: -1
+head-star
+  rotate: false
+  xy: 77, 69
+  size: 61, 61
+  orig: 63, 63
+  offset: 1, 1
+  index: -1
+piece01-1
+  rotate: false
+  xy: 2, 132
+  size: 79, 75
+  orig: 79, 75
+  offset: 0, 0
+  index: -1
+piece01-2
+  rotate: false
+  xy: 2, 264
+  size: 94, 80
+  orig: 94, 80
+  offset: 0, 0
+  index: -1
+piece02
+  rotate: true
+  xy: 2, 72
+  size: 58, 73
+  orig: 58, 73
+  offset: 0, 0
+  index: -1
+piece03
+  rotate: false
+  xy: 2, 209
+  size: 81, 53
+  orig: 81, 53
+  offset: 0, 0
+  index: -1
+piece04
+  rotate: false
+  xy: 111, 364
+  size: 18, 45
+  orig: 18, 45
+  offset: 0, 0
+  index: -1
+piece05
+  rotate: false
+  xy: 111, 324
+  size: 11, 38
+  orig: 11, 38
+  offset: 0, 0
+  index: -1

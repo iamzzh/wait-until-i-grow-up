@@ -1,0 +1,27 @@
+
+monster43.png
+size: 477,327
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 2
+  size: 414, 323
+  orig: 414, 323
+  offset: 0, 0
+  index: -1
+piece01
+  rotate: false
+  xy: 418, 219
+  size: 49, 106
+  orig: 49, 106
+  offset: 0, 0
+  index: -1
+piece02
+  rotate: true
+  xy: 418, 134
+  size: 83, 57
+  orig: 83, 57
+  offset: 0, 0
+  index: -1

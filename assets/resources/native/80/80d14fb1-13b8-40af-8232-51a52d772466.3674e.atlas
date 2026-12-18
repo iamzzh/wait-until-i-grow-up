@@ -1,0 +1,41 @@
+
+monster17.png
+size: 651,221
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 468, 102
+  size: 117, 166
+  orig: 118, 167
+  offset: 1, 0
+  index: -1
+hand01
+  rotate: true
+  xy: 240, 2
+  size: 217, 226
+  orig: 218, 227
+  offset: 0, 1
+  index: -1
+hand02
+  rotate: true
+  xy: 2, 3
+  size: 216, 236
+  orig: 216, 237
+  offset: 0, 0
+  index: -1
+piece01
+  rotate: true
+  xy: 610, 46
+  size: 54, 39
+  orig: 55, 42
+  offset: 1, 3
+  index: -1
+piece02
+  rotate: true
+  xy: 468, 5
+  size: 95, 140
+  orig: 96, 141
+  offset: 0, 0
+  index: -1

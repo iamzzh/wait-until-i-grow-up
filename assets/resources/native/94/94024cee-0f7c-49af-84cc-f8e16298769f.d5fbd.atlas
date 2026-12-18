@@ -1,0 +1,153 @@
+
+gojo.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+part00
+  rotate: false
+  xy: 6, 6
+  size: 280, 304
+  orig: 280, 304
+  offset: 0, 0
+  index: -1
+part01
+  rotate: false
+  xy: 390, 6
+  size: 124, 136
+  orig: 124, 136
+  offset: 0, 0
+  index: -1
+part02
+  rotate: false
+  xy: 774, 6
+  size: 112, 136
+  orig: 112, 136
+  offset: 0, 0
+  index: -1
+part03
+  rotate: false
+  xy: 1158, 6
+  size: 60, 64
+  orig: 60, 64
+  offset: 0, 0
+  index: -1
+part04
+  rotate: false
+  xy: 6, 390
+  size: 56, 68
+  orig: 56, 68
+  offset: 0, 0
+  index: -1
+part05
+  rotate: false
+  xy: 390, 390
+  size: 56, 64
+  orig: 56, 64
+  offset: 0, 0
+  index: -1
+part06
+  rotate: false
+  xy: 774, 390
+  size: 52, 52
+  orig: 52, 52
+  offset: 0, 0
+  index: -1
+part07
+  rotate: false
+  xy: 1158, 390
+  size: 48, 56
+  orig: 48, 56
+  offset: 0, 0
+  index: -1
+part08
+  rotate: false
+  xy: 6, 774
+  size: 40, 44
+  orig: 40, 44
+  offset: 0, 0
+  index: -1
+part09
+  rotate: false
+  xy: 390, 774
+  size: 32, 36
+  orig: 32, 36
+  offset: 0, 0
+  index: -1
+part10
+  rotate: false
+  xy: 774, 774
+  size: 148, 60
+  orig: 148, 60
+  offset: 0, 0
+  index: -1
+part11
+  rotate: false
+  xy: 1158, 774
+  size: 52, 60
+  orig: 52, 60
+  offset: 0, 0
+  index: -1
+part12
+  rotate: false
+  xy: 6, 1158
+  size: 36, 32
+  orig: 36, 32
+  offset: 0, 0
+  index: -1
+part13
+  rotate: false
+  xy: 390, 1158
+  size: 28, 20
+  orig: 28, 20
+  offset: 0, 0
+  index: -1
+part14
+  rotate: false
+  xy: 774, 1158
+  size: 32, 20
+  orig: 32, 20
+  offset: 0, 0
+  index: -1
+part15
+  rotate: false
+  xy: 1158, 1158
+  size: 40, 44
+  orig: 40, 44
+  offset: 0, 0
+  index: -1
+part16
+  rotate: false
+  xy: 6, 1542
+  size: 40, 52
+  orig: 40, 52
+  offset: 0, 0
+  index: -1
+part17
+  rotate: false
+  xy: 390, 1542
+  size: 56, 88
+  orig: 56, 88
+  offset: 0, 0
+  index: -1
+part18
+  rotate: false
+  xy: 774, 1542
+  size: 116, 80
+  orig: 116, 80
+  offset: 0, 0
+  index: -1
+part19
+  rotate: false
+  xy: 1158, 1542
+  size: 36, 80
+  orig: 36, 80
+  offset: 0, 0
+  index: -1
+hidden
+  rotate: false
+  xy: 2044, 2044
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1

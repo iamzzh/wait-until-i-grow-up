@@ -1,0 +1,62 @@
+
+monster25.png
+size: 795,341
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 6
+  size: 346, 333
+  orig: 346, 333
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 502, 14
+  size: 139, 138
+  orig: 139, 138
+  offset: 0, 0
+  index: -1
+piece01
+  rotate: true
+  xy: 642, 59
+  size: 109, 86
+  orig: 109, 88
+  offset: 0, 1
+  index: -1
+piece02
+  rotate: true
+  xy: 642, 2
+  size: 55, 88
+  orig: 55, 88
+  offset: 0, 0
+  index: -1
+piece03
+  rotate: true
+  xy: 730, 72
+  size: 96, 63
+  orig: 96, 63
+  offset: 0, 0
+  index: -1
+piece04
+  rotate: false
+  xy: 350, 14
+  size: 150, 139
+  orig: 150, 139
+  offset: 0, 0
+  index: -1
+piece05
+  rotate: false
+  xy: 589, 170
+  size: 149, 169
+  orig: 149, 169
+  offset: 0, 0
+  index: -1
+piece06
+  rotate: false
+  xy: 350, 155
+  size: 237, 184
+  orig: 237, 184
+  offset: 0, 0
+  index: -1

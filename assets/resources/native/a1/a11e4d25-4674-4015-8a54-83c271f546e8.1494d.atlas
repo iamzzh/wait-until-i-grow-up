@@ -1,0 +1,97 @@
+
+monster21.png
+size: 257,882
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+arm01
+  rotate: true
+  xy: 2, 8
+  size: 64, 83
+  orig: 68, 83
+  offset: 4, 0
+  index: -1
+arm02
+  rotate: true
+  xy: 87, 29
+  size: 43, 58
+  orig: 43, 58
+  offset: 0, 0
+  index: -1
+body
+  rotate: true
+  xy: 145, 241
+  size: 107, 110
+  orig: 107, 110
+  offset: 0, 0
+  index: -1
+body02
+  rotate: false
+  xy: 128, 149
+  size: 127, 90
+  orig: 127, 90
+  offset: 0, 0
+  index: -1
+foot01
+  rotate: false
+  xy: 199, 719
+  size: 51, 161
+  orig: 51, 161
+  offset: 0, 0
+  index: -1
+foot02
+  rotate: false
+  xy: 207, 2
+  size: 40, 145
+  orig: 40, 145
+  offset: 0, 0
+  index: -1
+hand01
+  rotate: false
+  xy: 2, 320
+  size: 141, 266
+  orig: 141, 266
+  offset: 0, 0
+  index: -1
+hand02
+  rotate: false
+  xy: 145, 350
+  size: 104, 236
+  orig: 104, 236
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 2, 588
+  size: 292, 195
+  orig: 292, 195
+  offset: 0, 0
+  index: -1
+leg01
+  rotate: false
+  xy: 199, 588
+  size: 55, 129
+  orig: 55, 129
+  offset: 0, 0
+  index: -1
+leg02
+  rotate: false
+  xy: 155, 22
+  size: 50, 125
+  orig: 50, 125
+  offset: 0, 0
+  index: -1
+skirt01
+  rotate: false
+  xy: 2, 149
+  size: 124, 169
+  orig: 124, 169
+  offset: 0, 0
+  index: -1
+skirt02
+  rotate: true
+  xy: 2, 74
+  size: 73, 151
+  orig: 73, 151
+  offset: 0, 0
+  index: -1

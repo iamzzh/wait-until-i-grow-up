@@ -1,0 +1,34 @@
+
+monster5.png
+size: 181,159
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 16
+  size: 118, 141
+  orig: 118, 141
+  offset: 0, 0
+  index: -1
+piece01
+  rotate: true
+  xy: 122, 2
+  size: 38, 39
+  orig: 38, 39
+  offset: 0, 0
+  index: -1
+piece02
+  rotate: false
+  xy: 122, 101
+  size: 57, 56
+  orig: 58, 57
+  offset: 0, 1
+  index: -1
+piece03
+  rotate: false
+  xy: 122, 42
+  size: 56, 57
+  orig: 58, 57
+  offset: 2, 0
+  index: -1

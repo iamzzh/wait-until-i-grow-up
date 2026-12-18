@@ -1,0 +1,48 @@
+
+monster6.png
+size: 642,290
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 2
+  size: 249, 286
+  orig: 252, 286
+  offset: 0, 0
+  index: -1
+foot
+  rotate: false
+  xy: 253, 154
+  size: 231, 134
+  orig: 231, 134
+  offset: 0, 0
+  index: -1
+hand
+  rotate: false
+  xy: 385, 22
+  size: 98, 130
+  orig: 98, 130
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 253, 21
+  size: 130, 131
+  orig: 130, 131
+  offset: 0, 0
+  index: -1
+skul
+  rotate: false
+  xy: 485, 3
+  size: 134, 112
+  orig: 134, 112
+  offset: 0, 0
+  index: -1
+skullight
+  rotate: true
+  xy: 486, 117
+  size: 171, 154
+  orig: 177, 159
+  offset: 2, 3
+  index: -1

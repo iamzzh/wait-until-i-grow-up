@@ -1,0 +1,67 @@
+
+astral223_fx.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+wave
+  rotate: false
+  xy: 4,4
+  size: 256,288
+  orig: 256,288
+  offset: 0,0
+  index: -1
+sword
+  rotate: false
+  xy: 264,4
+  size: 112,112
+  orig: 112,112
+  offset: 0,0
+  index: -1
+plume
+  rotate: false
+  xy: 380,4
+  size: 192,224
+  orig: 192,224
+  offset: 0,0
+  index: -1
+ring
+  rotate: false
+  xy: 576,4
+  size: 256,96
+  orig: 256,96
+  offset: 0,0
+  index: -1
+
+white_glow.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+white_glow
+  rotate: false
+  xy: 0,0
+  size: 512,128
+  orig: 512,128
+  offset: 0,0
+  index: -1
+white_trail
+  rotate: false
+  xy: 0,128
+  size: 512,128
+  orig: 512,128
+  offset: 0,0
+  index: -1
+
+astral223_motif.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+motif
+  rotate: false
+  xy: 4,4
+  size: 162,192
+  orig: 162,192
+  offset: 0,0
+  index: -1

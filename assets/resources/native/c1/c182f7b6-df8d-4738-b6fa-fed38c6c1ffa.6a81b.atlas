@@ -1,0 +1,13 @@
+
+moon_asura222.png
+size: 384,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+moon_asura222
+  rotate: false
+  xy: 0,0
+  size: 384,256
+  orig: 384,256
+  offset: 0,0
+  index: -1

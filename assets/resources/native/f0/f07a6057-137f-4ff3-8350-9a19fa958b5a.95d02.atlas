@@ -1,0 +1,41 @@
+
+monster19.png
+size: 317,225
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 2, 2
+  size: 221, 250
+  orig: 221, 250
+  offset: 0, 0
+  index: -1
+ear01
+  rotate: true
+  xy: 254, 10
+  size: 76, 24
+  orig: 78, 24
+  offset: 2, 0
+  index: -1
+ear02
+  rotate: false
+  xy: 254, 88
+  size: 47, 44
+  orig: 47, 44
+  offset: 0, 0
+  index: -1
+thunder01
+  rotate: false
+  xy: 254, 134
+  size: 61, 89
+  orig: 61, 89
+  offset: 0, 0
+  index: -1
+thunder02
+  rotate: false
+  xy: 280, 34
+  size: 29, 52
+  orig: 29, 61
+  offset: 0, 9
+  index: -1

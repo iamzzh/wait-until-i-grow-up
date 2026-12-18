@@ -1,0 +1,20 @@
+
+monster3.png
+size: 352,153
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+head
+  rotate: false
+  xy: 194, 2
+  size: 156, 149
+  orig: 156, 149
+  offset: 0, 0
+  index: -1
+leg
+  rotate: false
+  xy: 2, 6
+  size: 190, 145
+  orig: 190, 145
+  offset: 0, 0
+  index: -1

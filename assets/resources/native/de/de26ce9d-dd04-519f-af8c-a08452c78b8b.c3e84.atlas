@@ -1,0 +1,20 @@
+
+shura_blood_flame.png
+size: 768,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lava
+  rotate: false
+  xy: 8, 8
+  size: 740, 195
+  orig: 740, 195
+  offset: 0, 0
+  index: -1
+burn
+  rotate: false
+  xy: 8, 250
+  size: 210, 187
+  orig: 210, 187
+  offset: 0, 0
+  index: -1

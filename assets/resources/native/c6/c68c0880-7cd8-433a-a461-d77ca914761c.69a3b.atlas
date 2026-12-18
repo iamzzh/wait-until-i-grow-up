@@ -1,0 +1,251 @@
+
+tide223.png
+size: 1536,768
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0019_scapula
+  rotate: false
+  xy: 4,4
+  size: 87,75
+  orig: 87,75
+  offset: 0,0
+  index: -1
+_0020_leftarm
+  rotate: false
+  xy: 95,4
+  size: 57,57
+  orig: 57,57
+  offset: 0,0
+  index: -1
+_0021_leftarm2
+  rotate: false
+  xy: 156,4
+  size: 51,48
+  orig: 51,48
+  offset: 0,0
+  index: -1
+_0022_leftarm
+  rotate: false
+  xy: 211,4
+  size: 63,87
+  orig: 63,87
+  offset: 0,0
+  index: -1
+_0024_belt
+  rotate: false
+  xy: 278,4
+  size: 102,48
+  orig: 102,48
+  offset: 0,0
+  index: -1
+_0025_towel1
+  rotate: false
+  xy: 384,4
+  size: 39,48
+  orig: 39,48
+  offset: 0,0
+  index: -1
+_0026_towel
+  rotate: false
+  xy: 427,4
+  size: 30,51
+  orig: 30,51
+  offset: 0,0
+  index: -1
+_0027_waist
+  rotate: false
+  xy: 461,4
+  size: 21,24
+  orig: 21,24
+  offset: 0,0
+  index: -1
+_0028_waist1
+  rotate: false
+  xy: 486,4
+  size: 66,27
+  orig: 66,27
+  offset: 0,0
+  index: -1
+_0029_waist2
+  rotate: false
+  xy: 556,4
+  size: 33,48
+  orig: 33,48
+  offset: 0,0
+  index: -1
+_0030_waist3
+  rotate: false
+  xy: 593,4
+  size: 81,45
+  orig: 81,45
+  offset: 0,0
+  index: -1
+_0031_waist4
+  rotate: false
+  xy: 678,4
+  size: 66,75
+  orig: 66,75
+  offset: 0,0
+  index: -1
+_0032_body
+  rotate: false
+  xy: 748,4
+  size: 126,102
+  orig: 126,102
+  offset: 0,0
+  index: -1
+_0033_foot
+  rotate: false
+  xy: 878,4
+  size: 36,15
+  orig: 36,15
+  offset: 0,0
+  index: -1
+_0034_leg
+  rotate: false
+  xy: 918,4
+  size: 39,30
+  orig: 39,30
+  offset: 0,0
+  index: -1
+_0035_thigh
+  rotate: false
+  xy: 961,4
+  size: 60,66
+  orig: 60,66
+  offset: 0,0
+  index: -1
+_0036_foot2
+  rotate: false
+  xy: 1025,4
+  size: 33,21
+  orig: 33,21
+  offset: 0,0
+  index: -1
+_0037_-leg2
+  rotate: false
+  xy: 1062,4
+  size: 42,42
+  orig: 42,42
+  offset: 0,0
+  index: -1
+_0038_thigh3
+  rotate: false
+  xy: 1108,4
+  size: 63,75
+  orig: 63,75
+  offset: 0,0
+  index: -1
+_0039_hand
+  rotate: false
+  xy: 1175,4
+  size: 39,36
+  orig: 39,36
+  offset: 0,0
+  index: -1
+_0040_scapula2
+  rotate: false
+  xy: 1218,4
+  size: 45,54
+  orig: 45,54
+  offset: 0,0
+  index: -1
+_0041_hand2
+  rotate: false
+  xy: 1267,4
+  size: 45,54
+  orig: 45,54
+  offset: 0,0
+  index: -1
+_0042_arm
+  rotate: false
+  xy: 1316,4
+  size: 42,66
+  orig: 42,66
+  offset: 0,0
+  index: -1
+_0043_curtain
+  rotate: false
+  xy: 1362,4
+  size: 120,87
+  orig: 120,87
+  offset: 0,0
+  index: -1
+_0044_cape1
+  rotate: false
+  xy: 4,110
+  size: 293,196
+  orig: 293,196
+  offset: 0,0
+  index: -1
+_0045_cape2
+  rotate: false
+  xy: 301,110
+  size: 171,153
+  orig: 171,153
+  offset: 0,0
+  index: -1
+_0046_cape3
+  rotate: false
+  xy: 476,110
+  size: 117,147
+  orig: 117,147
+  offset: 0,0
+  index: -1
+_0047_weapons
+  rotate: false
+  xy: 597,110
+  size: 335,162
+  orig: 335,162
+  offset: 0,0
+  index: -1
+_cat_tail
+  rotate: false
+  xy: 936,110
+  size: 227,258
+  orig: 227,258
+  offset: 0,0
+  index: -1
+_wine_gourd
+  rotate: false
+  xy: 1167,110
+  size: 179,267
+  orig: 179,267
+  offset: 0,0
+  index: -1
+skin_head
+  rotate: false
+  xy: 4,381
+  size: 384,336
+  orig: 384,336
+  offset: 0,0
+  index: -1
+detail_charm
+  rotate: false
+  xy: 392,381
+  size: 160,108
+  orig: 160,108
+  offset: 0,0
+  index: -1
+detail_sash
+  rotate: false
+  xy: 556,381
+  size: 160,153
+  orig: 160,153
+  offset: 0,0
+  index: -1
+detail_cloak
+  rotate: false
+  xy: 720,381
+  size: 160,129
+  orig: 160,129
+  offset: 0,0
+  index: -1
+backpack_box
+  rotate: false
+  xy: 884,381
+  size: 192,204
+  orig: 192,204
+  offset: 0,0
+  index: -1

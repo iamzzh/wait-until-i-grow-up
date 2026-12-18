@@ -1,0 +1,90 @@
+
+monster27.png
+size: 1047,207
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+arm01
+  rotate: true
+  xy: 384, 17
+  size: 60, 115
+  orig: 60, 115
+  offset: 0, 0
+  index: -1
+arm02
+  rotate: true
+  xy: 940, 33
+  size: 74, 105
+  orig: 74, 105
+  offset: 0, 0
+  index: -1
+body
+  rotate: true
+  xy: 608, 7
+  size: 56, 94
+  orig: 56, 94
+  offset: 0, 0
+  index: -1
+cloak01
+  rotate: false
+  xy: 840, 12
+  size: 98, 95
+  orig: 98, 95
+  offset: 0, 0
+  index: -1
+cloak02
+  rotate: false
+  xy: 707, 121
+  size: 188, 84
+  orig: 189, 84
+  offset: 1, 0
+  index: -1
+fur
+  rotate: false
+  xy: 501, 6
+  size: 105, 57
+  orig: 106, 57
+  offset: 1, 0
+  index: -1
+hand01
+  rotate: false
+  xy: 558, 65
+  size: 147, 140
+  orig: 147, 140
+  offset: 0, 0
+  index: -1
+hand02
+  rotate: false
+  xy: 707, 2
+  size: 131, 117
+  orig: 131, 117
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 2, 3
+  size: 202, 233
+  orig: 202, 233
+  offset: 0, 0
+  index: -1
+skirt01
+  rotate: false
+  xy: 237, 49
+  size: 145, 156
+  orig: 145, 156
+  offset: 0, 0
+  index: -1
+skirt02
+  rotate: true
+  xy: 384, 79
+  size: 126, 172
+  orig: 136, 172
+  offset: 10, 0
+  index: -1
+skirt03
+  rotate: true
+  xy: 897, 109
+  size: 96, 148
+  orig: 96, 148
+  offset: 0, 0
+  index: -1

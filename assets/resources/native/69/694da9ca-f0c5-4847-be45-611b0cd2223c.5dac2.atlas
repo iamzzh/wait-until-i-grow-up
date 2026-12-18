@@ -1,0 +1,20 @@
+
+npc01_tx_xiaohong.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+projectile
+  rotate: false
+  xy: 252, 4
+  size: 260, 137
+  orig: 260, 137
+  offset: 0, 0
+  index: -1
+impact
+  rotate: false
+  xy: 4, 4
+  size: 240, 245
+  orig: 240, 245
+  offset: 0, 0
+  index: -1

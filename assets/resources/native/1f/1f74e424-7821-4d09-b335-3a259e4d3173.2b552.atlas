@@ -1,0 +1,69 @@
+
+monster45.png
+size: 1200,492
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 2
+  size: 574, 488
+  orig: 574, 488
+  offset: 0, 0
+  index: -1
+foot01
+  rotate: false
+  xy: 646, 25
+  size: 218, 132
+  orig: 218, 132
+  offset: 0, 0
+  index: -1
+foot02
+  rotate: false
+  xy: 983, 198
+  size: 198, 113
+  orig: 198, 113
+  offset: 0, 0
+  index: -1
+hand01
+  rotate: false
+  xy: 578, 159
+  size: 233, 331
+  orig: 233, 331
+  offset: 0, 0
+  index: -1
+hand02
+  rotate: true
+  xy: 983, 313
+  size: 177, 215
+  orig: 177, 215
+  offset: 0, 0
+  index: -1
+mouth01
+  rotate: true
+  xy: 578, 17
+  size: 140, 66
+  orig: 140, 66
+  offset: 0, 0
+  index: -1
+mouth02
+  rotate: true
+  xy: 866, 21
+  size: 175, 174
+  orig: 175, 174
+  offset: 0, 0
+  index: -1
+piece01
+  rotate: true
+  xy: 813, 268
+  size: 222, 168
+  orig: 222, 168
+  offset: 0, 0
+  index: -1
+shoulder01
+  rotate: false
+  xy: 1042, 70
+  size: 126, 126
+  orig: 126, 126
+  offset: 0, 0
+  index: -1

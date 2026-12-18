@@ -1,0 +1,41 @@
+
+monster41.png
+size: 282,337
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 2
+  size: 199, 123
+  orig: 199, 123
+  offset: 0, 0
+  index: -1
+foot01
+  rotate: false
+  xy: 165, 218
+  size: 115, 117
+  orig: 115, 117
+  offset: 0, 0
+  index: -1
+foot02
+  rotate: false
+  xy: 203, 11
+  size: 55, 117
+  orig: 55, 120
+  offset: 0, 0
+  index: -1
+foot03
+  rotate: true
+  xy: 165, 130
+  size: 86, 100
+  orig: 87, 100
+  offset: 1, 0
+  index: -1
+head
+  rotate: true
+  xy: 2, 127
+  size: 208, 161
+  orig: 208, 162
+  offset: 0, 0
+  index: -1

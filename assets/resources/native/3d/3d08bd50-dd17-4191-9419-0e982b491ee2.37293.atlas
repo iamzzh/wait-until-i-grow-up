@@ -1,0 +1,34 @@
+
+monster13.png
+size: 401,157
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 11
+  size: 163, 144
+  orig: 164, 144
+  offset: 0, 0
+  index: -1
+piece01
+  rotate: true
+  xy: 167, 17
+  size: 138, 119
+  orig: 141, 119
+  offset: 0, 0
+  index: -1
+piece02
+  rotate: true
+  xy: 288, 45
+  size: 110, 111
+  orig: 110, 111
+  offset: 0, 0
+  index: -1
+tail
+  rotate: true
+  xy: 288, 2
+  size: 41, 34
+  orig: 41, 34
+  offset: 0, 0
+  index: -1

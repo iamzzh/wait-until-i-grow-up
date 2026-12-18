@@ -1,0 +1,76 @@
+
+monster16.png
+size: 472,549
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 2, 149
+  size: 398, 227
+  orig: 399, 227
+  offset: 0, 0
+  index: -1
+foot01
+  rotate: false
+  xy: 329, 2
+  size: 90, 77
+  orig: 90, 77
+  offset: 0, 0
+  index: -1
+foot02
+  rotate: true
+  xy: 231, 156
+  size: 79, 96
+  orig: 85, 99
+  offset: 0, 0
+  index: -1
+s01
+  rotate: true
+  xy: 403, 351
+  size: 78, 50
+  orig: 78, 50
+  offset: 0, 0
+  index: -1
+s02
+  rotate: true
+  xy: 231, 390
+  size: 157, 152
+  orig: 161, 153
+  offset: 0, 0
+  index: -1
+s022
+  rotate: true
+  xy: 329, 81
+  size: 154, 120
+  orig: 155, 120
+  offset: 0, 0
+  index: -1
+s03
+  rotate: false
+  xy: 2, 4
+  size: 163, 143
+  orig: 172, 143
+  offset: 0, 0
+  index: -1
+s04
+  rotate: true
+  xy: 231, 237
+  size: 151, 170
+  orig: 152, 170
+  offset: 1, 0
+  index: -1
+s05
+  rotate: true
+  xy: 167, 8
+  size: 139, 160
+  orig: 139, 161
+  offset: 0, 0
+  index: -1
+s06
+  rotate: true
+  xy: 385, 431
+  size: 116, 85
+  orig: 116, 85
+  offset: 0, 0
+  index: -1

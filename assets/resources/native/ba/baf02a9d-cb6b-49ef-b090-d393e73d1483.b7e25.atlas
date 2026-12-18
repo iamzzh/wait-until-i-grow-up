@@ -1,0 +1,27 @@
+
+monster36.png
+size: 353,151
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 264, 57
+  size: 87, 92
+  orig: 91, 93
+  offset: 3, 0
+  index: -1
+head
+  rotate: true
+  xy: 2, 2
+  size: 147, 152
+  orig: 147, 153
+  offset: 0, 1
+  index: -1
+tail
+  rotate: false
+  xy: 156, 11
+  size: 106, 138
+  orig: 106, 138
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,160 @@
+
+saitama.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+part00
+  rotate: false
+  xy: 6, 6
+  size: 264, 272
+  orig: 264, 272
+  offset: 0, 0
+  index: -1
+part01
+  rotate: false
+  xy: 390, 6
+  size: 156, 156
+  orig: 156, 156
+  offset: 0, 0
+  index: -1
+part02
+  rotate: false
+  xy: 774, 6
+  size: 100, 84
+  orig: 100, 84
+  offset: 0, 0
+  index: -1
+part03
+  rotate: false
+  xy: 1158, 6
+  size: 92, 80
+  orig: 92, 80
+  offset: 0, 0
+  index: -1
+part04
+  rotate: false
+  xy: 6, 390
+  size: 76, 80
+  orig: 76, 80
+  offset: 0, 0
+  index: -1
+part05
+  rotate: false
+  xy: 390, 390
+  size: 40, 36
+  orig: 40, 36
+  offset: 0, 0
+  index: -1
+part06
+  rotate: false
+  xy: 774, 390
+  size: 68, 68
+  orig: 68, 68
+  offset: 0, 0
+  index: -1
+part07
+  rotate: false
+  xy: 1158, 390
+  size: 76, 68
+  orig: 76, 68
+  offset: 0, 0
+  index: -1
+part08
+  rotate: false
+  xy: 6, 774
+  size: 56, 72
+  orig: 56, 72
+  offset: 0, 0
+  index: -1
+part09
+  rotate: false
+  xy: 390, 774
+  size: 40, 44
+  orig: 40, 44
+  offset: 0, 0
+  index: -1
+part10
+  rotate: false
+  xy: 774, 774
+  size: 172, 76
+  orig: 172, 76
+  offset: 0, 0
+  index: -1
+part11
+  rotate: false
+  xy: 1158, 774
+  size: 48, 72
+  orig: 48, 72
+  offset: 0, 0
+  index: -1
+part12
+  rotate: false
+  xy: 6, 1158
+  size: 44, 68
+  orig: 44, 68
+  offset: 0, 0
+  index: -1
+part13
+  rotate: false
+  xy: 390, 1158
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+part14
+  rotate: false
+  xy: 774, 1158
+  size: 40, 36
+  orig: 40, 36
+  offset: 0, 0
+  index: -1
+part15
+  rotate: false
+  xy: 1158, 1158
+  size: 36, 28
+  orig: 36, 28
+  offset: 0, 0
+  index: -1
+part16
+  rotate: false
+  xy: 6, 1542
+  size: 32, 24
+  orig: 32, 24
+  offset: 0, 0
+  index: -1
+part17
+  rotate: false
+  xy: 390, 1542
+  size: 200, 148
+  orig: 200, 148
+  offset: 0, 0
+  index: -1
+part18
+  rotate: false
+  xy: 774, 1542
+  size: 44, 32
+  orig: 44, 32
+  offset: 0, 0
+  index: -1
+part19
+  rotate: false
+  xy: 1158, 1542
+  size: 60, 52
+  orig: 60, 52
+  offset: 0, 0
+  index: -1
+hidden
+  rotate: false
+  xy: 2044, 2044
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+suit_hip
+  rotate: false
+  xy: 1600, 1600
+  size: 136, 72
+  orig: 136, 72
+  offset: 0, 0
+  index: -1

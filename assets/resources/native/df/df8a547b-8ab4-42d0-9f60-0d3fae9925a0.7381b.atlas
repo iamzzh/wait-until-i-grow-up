@@ -1,0 +1,48 @@
+
+monster20.png
+size: 581,348
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 2, 166
+  size: 180, 259
+  orig: 180, 259
+  offset: 0, 0
+  index: -1
+crystal01
+  rotate: true
+  xy: 404, 11
+  size: 123, 175
+  orig: 128, 182
+  offset: 3, 3
+  index: -1
+crystal02
+  rotate: false
+  xy: 480, 190
+  size: 97, 156
+  orig: 104, 165
+  offset: 4, 4
+  index: -1
+leaf01
+  rotate: false
+  xy: 2, 2
+  size: 184, 162
+  orig: 184, 162
+  offset: 0, 0
+  index: -1
+leaf02
+  rotate: false
+  xy: 188, 31
+  size: 214, 103
+  orig: 214, 103
+  offset: 0, 0
+  index: -1
+tail
+  rotate: true
+  xy: 263, 136
+  size: 210, 215
+  orig: 210, 215
+  offset: 0, 0
+  index: -1

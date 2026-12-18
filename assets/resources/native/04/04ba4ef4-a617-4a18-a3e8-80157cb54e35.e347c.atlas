@@ -1,0 +1,174 @@
+
+monster30.png
+size: 1417,296
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+arm01
+  rotate: true
+  xy: 1247, 46
+  size: 90, 79
+  orig: 90, 79
+  offset: 0, 0
+  index: -1
+arm02
+  rotate: false
+  xy: 511, 4
+  size: 50, 55
+  orig: 50, 55
+  offset: 0, 0
+  index: -1
+back01
+  rotate: true
+  xy: 863, 128
+  size: 166, 124
+  orig: 166, 124
+  offset: 0, 0
+  index: -1
+back02
+  rotate: true
+  xy: 333, 34
+  size: 260, 105
+  orig: 260, 105
+  offset: 0, 0
+  index: -1
+back03
+  rotate: false
+  xy: 964, 20
+  size: 97, 106
+  orig: 97, 107
+  offset: 0, 0
+  index: -1
+back04
+  rotate: true
+  xy: 2, 8
+  size: 286, 329
+  orig: 286, 329
+  offset: 0, 0
+  index: -1
+back05
+  rotate: true
+  xy: 1060, 138
+  size: 101, 306
+  orig: 101, 307
+  offset: 0, 1
+  index: -1
+body
+  rotate: false
+  xy: 989, 140
+  size: 62, 60
+  orig: 63, 60
+  offset: 0, 0
+  index: -1
+body02
+  rotate: false
+  xy: 1158, 45
+  size: 87, 91
+  orig: 87, 91
+  offset: 0, 0
+  index: -1
+foot01
+  rotate: true
+  xy: 563, 5
+  size: 81, 192
+  orig: 81, 192
+  offset: 0, 0
+  index: -1
+foot02
+  rotate: false
+  xy: 750, 119
+  size: 111, 175
+  orig: 111, 175
+  offset: 0, 0
+  index: -1
+hand01
+  rotate: false
+  xy: 471, 2
+  size: 38, 57
+  orig: 38, 57
+  offset: 0, 0
+  index: -1
+hand02
+  rotate: false
+  xy: 1328, 85
+  size: 85, 51
+  orig: 85, 51
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 1063, 35
+  size: 101, 93
+  orig: 101, 93
+  offset: 0, 0
+  index: -1
+leg01
+  rotate: false
+  xy: 989, 202
+  size: 69, 92
+  orig: 69, 92
+  offset: 0, 0
+  index: -1
+leg02
+  rotate: false
+  xy: 757, 6
+  size: 65, 111
+  orig: 65, 111
+  offset: 0, 0
+  index: -1
+piece01
+  rotate: true
+  xy: 1063, 241
+  size: 53, 323
+  orig: 53, 324
+  offset: 0, 1
+  index: -1
+piece02
+  rotate: false
+  xy: 560, 88
+  size: 76, 206
+  orig: 76, 206
+  offset: 0, 0
+  index: -1
+shoulder01
+  rotate: true
+  xy: 1328, 23
+  size: 60, 51
+  orig: 61, 51
+  offset: 0, 0
+  index: -1
+shoulder02
+  rotate: false
+  xy: 1368, 192
+  size: 47, 47
+  orig: 47, 47
+  offset: 0, 0
+  index: -1
+wing01
+  rotate: true
+  xy: 440, 61
+  size: 233, 118
+  orig: 233, 118
+  offset: 0, 0
+  index: -1
+wing02
+  rotate: true
+  xy: 638, 98
+  size: 196, 110
+  orig: 197, 110
+  offset: 0, 0
+  index: -1
+wing03
+  rotate: true
+  xy: 824, 7
+  size: 110, 138
+  orig: 110, 138
+  offset: 0, 0
+  index: -1
+wing04
+  rotate: true
+  xy: 333, 2
+  size: 30, 136
+  orig: 30, 136
+  offset: 0, 0
+  index: -1

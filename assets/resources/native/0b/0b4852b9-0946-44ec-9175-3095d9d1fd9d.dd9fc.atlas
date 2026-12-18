@@ -1,0 +1,55 @@
+
+monster22.png
+size: 491,177
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 2
+  size: 269, 173
+  orig: 269, 174
+  offset: 0, 1
+  index: -1
+head
+  rotate: false
+  xy: 273, 26
+  size: 142, 149
+  orig: 142, 150
+  offset: 0, 0
+  index: -1
+piece01
+  rotate: true
+  xy: 273, 13
+  size: 11, 28
+  orig: 12, 28
+  offset: 0, 0
+  index: -1
+piece02
+  rotate: true
+  xy: 332, 12
+  size: 12, 15
+  orig: 12, 15
+  offset: 0, 0
+  index: -1
+piece03
+  rotate: true
+  xy: 303, 12
+  size: 12, 27
+  orig: 12, 27
+  offset: 0, 0
+  index: -1
+piece04
+  rotate: false
+  xy: 349, 10
+  size: 14, 14
+  orig: 14, 14
+  offset: 0, 0
+  index: -1
+tail
+  rotate: false
+  xy: 417, 26
+  size: 72, 149
+  orig: 72, 149
+  offset: 0, 0
+  index: -1

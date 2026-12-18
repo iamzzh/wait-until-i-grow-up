@@ -1,0 +1,62 @@
+
+monster34.png
+size: 326,147
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 264, 87
+  size: 58, 55
+  orig: 58, 55
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 2, 17
+  size: 128, 133
+  orig: 128, 133
+  offset: 0, 0
+  index: -1
+piece01
+  rotate: false
+  xy: 252, 40
+  size: 72, 45
+  orig: 72, 45
+  offset: 0, 0
+  index: -1
+piece02
+  rotate: false
+  xy: 240, 2
+  size: 49, 36
+  orig: 49, 36
+  offset: 0, 0
+  index: -1
+piece03
+  rotate: true
+  xy: 137, 2
+  size: 43, 45
+  orig: 43, 45
+  offset: 0, 0
+  index: -1
+piece04
+  rotate: false
+  xy: 184, 3
+  size: 54, 42
+  orig: 54, 42
+  offset: 0, 0
+  index: -1
+piece05
+  rotate: true
+  xy: 137, 90
+  size: 55, 125
+  orig: 55, 125
+  offset: 0, 0
+  index: -1
+piece06
+  rotate: true
+  xy: 137, 47
+  size: 41, 113
+  orig: 41, 113
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,27 @@
+
+monster2.png
+size: 279,164
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 2, 2
+  size: 160, 224
+  orig: 160, 224
+  offset: 0, 0
+  index: -1
+piece01
+  rotate: true
+  xy: 228, 97
+  size: 65, 49
+  orig: 65, 49
+  offset: 0, 0
+  index: -1
+piece02
+  rotate: true
+  xy: 228, 30
+  size: 65, 38
+  orig: 65, 38
+  offset: 0, 0
+  index: -1

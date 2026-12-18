@@ -1,0 +1,124 @@
+npc_xiaohong.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tail_left
+  rotate: false
+  xy: 4, 4
+  size: 284, 325
+  orig: 284, 325
+  offset: 0, 0
+  index: -1
+tail_center
+  rotate: false
+  xy: 296, 4
+  size: 303, 314
+  orig: 303, 314
+  offset: 0, 0
+  index: -1
+tail_right
+  rotate: false
+  xy: 607, 4
+  size: 334, 216
+  orig: 334, 216
+  offset: 0, 0
+  index: -1
+backhair
+  rotate: false
+  xy: 949, 4
+  size: 300, 338
+  orig: 300, 338
+  offset: 0, 0
+  index: -1
+torso
+  rotate: false
+  xy: 1257, 4
+  size: 219, 260
+  orig: 219, 260
+  offset: 0, 0
+  index: -1
+skirt
+  rotate: false
+  xy: 1484, 4
+  size: 322, 341
+  orig: 322, 341
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 4, 353
+  size: 235, 329
+  orig: 235, 329
+  offset: 0, 0
+  index: -1
+clear
+  rotate: false
+  xy: 247, 353
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+foot_left
+  rotate: false
+  xy: 256, 353
+  size: 59, 63
+  orig: 59, 63
+  offset: 0, 0
+  index: -1
+foot_right
+  rotate: false
+  xy: 323, 353
+  size: 67, 63
+  orig: 67, 63
+  offset: 0, 0
+  index: -1
+native_0011_l_clothes1
+  rotate: false
+  xy: 398, 353
+  size: 160, 128
+  orig: 160, 128
+  offset: 0, 0
+  index: -1
+native_0012_l_clothes2
+  rotate: false
+  xy: 566, 353
+  size: 144, 232
+  orig: 144, 232
+  offset: 0, 0
+  index: -1
+native_0013_l_hand
+  rotate: false
+  xy: 718, 353
+  size: 120, 104
+  orig: 120, 104
+  offset: 0, 0
+  index: -1
+native_0014_l_clothes3
+  rotate: false
+  xy: 846, 353
+  size: 96, 192
+  orig: 96, 192
+  offset: 0, 0
+  index: -1
+native_0032_r_hand
+  rotate: false
+  xy: 950, 353
+  size: 96, 104
+  orig: 96, 104
+  offset: 0, 0
+  index: -1
+native_0035_r_clothes
+  rotate: false
+  xy: 1054, 353
+  size: 216, 240
+  orig: 216, 240
+  offset: 0, 0
+  index: -1
+native_0036_r_clothes1
+  rotate: false
+  xy: 1278, 353
+  size: 160, 136
+  orig: 160, 136
+  offset: 0, 0
+  index: -1

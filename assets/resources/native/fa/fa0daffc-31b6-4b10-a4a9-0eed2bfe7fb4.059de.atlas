@@ -1,0 +1,41 @@
+
+monster8.png
+size: 551,166
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 442, 96
+  size: 95, 68
+  orig: 95, 68
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 2
+  size: 190, 162
+  orig: 190, 162
+  offset: 0, 0
+  index: -1
+piece01
+  rotate: false
+  xy: 442, 36
+  size: 107, 58
+  orig: 107, 58
+  offset: 0, 0
+  index: -1
+piece02
+  rotate: false
+  xy: 194, 5
+  size: 129, 159
+  orig: 129, 159
+  offset: 0, 0
+  index: -1
+piece03
+  rotate: true
+  xy: 325, 11
+  size: 153, 115
+  orig: 153, 115
+  offset: 0, 0
+  index: -1

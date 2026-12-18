@@ -1,0 +1,33 @@
+
+ember223_motif.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+motif
+  rotate: false
+  xy: 4,4
+  size: 192,180
+  orig: 192,180
+  offset: 0,0
+  index: -1
+
+white_glow.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+white_glow
+  rotate: false
+  xy: 0,0
+  size: 512,128
+  orig: 512,128
+  offset: 0,0
+  index: -1
+white_trail
+  rotate: false
+  xy: 0,128
+  size: 512,128
+  orig: 512,128
+  offset: 0,0
+  index: -1

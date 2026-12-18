@@ -1,0 +1,12 @@
+wheel.png
+size: 271,259
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+wheel
+  rotate: false
+  xy: 0,0
+  size: 271,259
+  orig: 271,259
+  offset: 0,0
+  index: -1

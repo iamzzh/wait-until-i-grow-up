@@ -1,0 +1,62 @@
+
+monster28.png
+size: 438,563
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+arm01
+  rotate: true
+  xy: 213, 423
+  size: 138, 223
+  orig: 138, 224
+  offset: 0, 1
+  index: -1
+arm02
+  rotate: true
+  xy: 213, 302
+  size: 119, 195
+  orig: 120, 195
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 2, 106
+  size: 209, 455
+  orig: 209, 455
+  offset: 0, 0
+  index: -1
+hand01
+  rotate: false
+  xy: 213, 134
+  size: 134, 166
+  orig: 134, 166
+  offset: 0, 0
+  index: -1
+hand02
+  rotate: true
+  xy: 252, 6
+  size: 126, 166
+  orig: 126, 166
+  offset: 0, 0
+  index: -1
+smoke01
+  rotate: false
+  xy: 2, 11
+  size: 179, 93
+  orig: 179, 93
+  offset: 0, 0
+  index: -1
+smoke02
+  rotate: false
+  xy: 183, 2
+  size: 67, 102
+  orig: 67, 102
+  offset: 0, 0
+  index: -1
+smoke03
+  rotate: true
+  xy: 349, 243
+  size: 57, 70
+  orig: 57, 70
+  offset: 0, 0
+  index: -1

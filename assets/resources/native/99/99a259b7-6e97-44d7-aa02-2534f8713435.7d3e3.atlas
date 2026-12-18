@@ -1,0 +1,66 @@
+swordfx.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+beam
+  rotate: false
+  xy: 0,0
+  size: 491,161
+  orig: 491,161
+  offset: 0,0
+  index: -1
+slash
+  rotate: false
+  xy: 512,0
+  size: 433,336
+  orig: 433,336
+  offset: 0,0
+  index: -1
+impact
+  rotate: false
+  xy: 0,512
+  size: 430,275
+  orig: 430,275
+  offset: 0,0
+  index: -1
+halo
+  rotate: false
+  xy: 512,512
+  size: 417,372
+  orig: 417,372
+  offset: 0,0
+  index: -1
+
+white_glow.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+white_glow
+  rotate: false
+  xy: 0,0
+  size: 512,128
+  orig: 512,128
+  offset: 0,0
+  index: -1
+white_trail
+  rotate: false
+  xy: 0,128
+  size: 512,128
+  orig: 512,128
+  offset: 0,0
+  index: -1
+
+mecha_blade220.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sword
+  rotate: false
+  xy: 0,0
+  size: 512,128
+  orig: 512,128
+  offset: 0,0
+  index: -1

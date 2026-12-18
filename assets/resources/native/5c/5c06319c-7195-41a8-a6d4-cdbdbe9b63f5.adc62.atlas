@@ -1,0 +1,62 @@
+
+sword_arc_moon222.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+wave_43
+  rotate: false
+  xy: 1,201
+  size: 165,124
+  orig: 212,152
+  offset: 30,4
+  index: -1
+wave_44
+  rotate: true
+  xy: 167,168
+  size: 157,123
+  orig: 212,152
+  offset: 38,4
+  index: -1
+wave_45
+  rotate: true
+  xy: 1,75
+  size: 125,107
+  orig: 212,152
+  offset: 69,4
+  index: -1
+wave_46
+  rotate: true
+  xy: 166,65
+  size: 102,100
+  orig: 212,152
+  offset: 88,4
+  index: -1
+wave_47
+  rotate: false
+  xy: 1,1
+  size: 70,73
+  orig: 212,152
+  offset: 116,4
+  index: -1
+wave_48
+  rotate: false
+  xy: 267,98
+  size: 55,70
+  orig: 212,152
+  offset: 116,4
+  index: -1
+wave_49
+  rotate: false
+  xy: 109,135
+  size: 56,65
+  orig: 212,152
+  offset: 115,4
+  index: -1
+wave_50
+  rotate: false
+  xy: 72,14
+  size: 56,60
+  orig: 212,152
+  offset: 115,4
+  index: -1

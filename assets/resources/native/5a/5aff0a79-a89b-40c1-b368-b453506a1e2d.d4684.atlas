@@ -1,0 +1,41 @@
+
+monster44.png
+size: 533,208
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 2, 2
+  size: 204, 298
+  orig: 206, 298
+  offset: 1, 0
+  index: -1
+feeler
+  rotate: true
+  xy: 405, 10
+  size: 55, 99
+  orig: 57, 102
+  offset: 2, 3
+  index: -1
+star
+  rotate: false
+  xy: 421, 95
+  size: 110, 111
+  orig: 114, 115
+  offset: 2, 2
+  index: -1
+wing01
+  rotate: true
+  xy: 302, 67
+  size: 139, 117
+  orig: 139, 127
+  offset: 0, 10
+  index: -1
+wing02
+  rotate: true
+  xy: 302, 11
+  size: 54, 101
+  orig: 54, 101
+  offset: 0, 0
+  index: -1

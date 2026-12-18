@@ -1,0 +1,55 @@
+
+monster29.png
+size: 792,592
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 553, 161
+  size: 237, 429
+  orig: 238, 429
+  offset: 0, 0
+  index: -1
+body02
+  rotate: true
+  xy: 2, 316
+  size: 274, 549
+  orig: 274, 549
+  offset: 0, 0
+  index: -1
+hair01
+  rotate: true
+  xy: 310, 134
+  size: 180, 167
+  orig: 180, 167
+  offset: 0, 0
+  index: -1
+hair02
+  rotate: false
+  xy: 676, 2
+  size: 110, 157
+  orig: 110, 157
+  offset: 0, 0
+  index: -1
+hair03
+  rotate: true
+  xy: 310, 55
+  size: 77, 151
+  orig: 77, 152
+  offset: 0, 1
+  index: -1
+head
+  rotate: true
+  xy: 2, 13
+  size: 301, 306
+  orig: 302, 306
+  offset: 0, 0
+  index: -1
+tail
+  rotate: true
+  xy: 479, 2
+  size: 157, 195
+  orig: 157, 195
+  offset: 0, 0
+  index: -1

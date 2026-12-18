@@ -1,0 +1,230 @@
+
+chuansongmen.png
+size: 283,1978
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chuansong/1_00003
+  rotate: false
+  xy: 189, 121
+  size: 92, 154
+  orig: 92, 174
+  offset: 0, 8
+  index: -1
+chuansong/2_00003
+  rotate: true
+  xy: 2, 2
+  size: 84, 187
+  orig: 92, 213
+  offset: 4, 8
+  index: -1
+chuansong/3_00003
+  rotate: false
+  xy: 191, 678
+  size: 65, 70
+  orig: 79, 72
+  offset: 4, 0
+  index: -1
+chuansong/4_00003
+  rotate: false
+  xy: 190, 318
+  size: 75, 147
+  orig: 84, 166
+  offset: 3, 12
+  index: -1
+chuansong/chuansongmen/chuansongmen_00000
+  rotate: false
+  xy: 2, 843
+  size: 192, 91
+  orig: 216, 106
+  offset: 12, 5
+  index: -1
+chuansong/chuansongmen/chuansongmen_00001
+  rotate: false
+  xy: 2, 1125
+  size: 192, 92
+  orig: 216, 106
+  offset: 12, 4
+  index: -1
+chuansong/chuansongmen/chuansongmen_00002
+  rotate: false
+  xy: 2, 1314
+  size: 193, 92
+  orig: 216, 106
+  offset: 11, 4
+  index: -1
+chuansong/chuansongmen/chuansongmen_00003
+  rotate: false
+  xy: 2, 1883
+  size: 195, 93
+  orig: 216, 106
+  offset: 9, 3
+  index: -1
+chuansong/chuansongmen/chuansongmen_00004
+  rotate: false
+  xy: 2, 1788
+  size: 195, 93
+  orig: 216, 106
+  offset: 9, 3
+  index: -1
+chuansong/chuansongmen/chuansongmen_00005
+  rotate: false
+  xy: 2, 1693
+  size: 194, 93
+  orig: 216, 106
+  offset: 10, 3
+  index: -1
+chuansong/chuansongmen/chuansongmen_00006
+  rotate: false
+  xy: 2, 1598
+  size: 193, 93
+  orig: 216, 106
+  offset: 11, 3
+  index: -1
+chuansong/chuansongmen/chuansongmen_00007
+  rotate: false
+  xy: 2, 1503
+  size: 192, 93
+  orig: 216, 106
+  offset: 12, 3
+  index: -1
+chuansong/chuansongmen/chuansongmen_00008
+  rotate: false
+  xy: 2, 1408
+  size: 191, 93
+  orig: 216, 106
+  offset: 13, 3
+  index: -1
+chuansong/chuansongmen/chuansongmen_00009
+  rotate: false
+  xy: 2, 1219
+  size: 190, 93
+  orig: 216, 106
+  offset: 14, 3
+  index: -1
+chuansong/chuansongmen/chuansongmen_00010
+  rotate: false
+  xy: 2, 1030
+  size: 189, 93
+  orig: 216, 106
+  offset: 15, 3
+  index: -1
+chuansong/chuansongmen/chuansongmen_00011
+  rotate: false
+  xy: 2, 655
+  size: 187, 93
+  orig: 216, 106
+  offset: 17, 3
+  index: -1
+chuansong/chuansongmen/chuansongmen_00012
+  rotate: false
+  xy: 2, 372
+  size: 186, 93
+  orig: 216, 106
+  offset: 18, 3
+  index: -1
+chuansong/chuansongmen/chuansongmen_00013
+  rotate: false
+  xy: 2, 277
+  size: 186, 93
+  orig: 216, 106
+  offset: 18, 3
+  index: -1
+chuansong/chuansongmen/chuansongmen_00014
+  rotate: false
+  xy: 2, 182
+  size: 185, 93
+  orig: 216, 106
+  offset: 19, 3
+  index: -1
+chuansong/chuansongmen/chuansongmen_00015
+  rotate: false
+  xy: 2, 88
+  size: 185, 92
+  orig: 216, 106
+  offset: 19, 4
+  index: -1
+chuansong/chuansongmen/chuansongmen_00016
+  rotate: false
+  xy: 2, 561
+  size: 189, 92
+  orig: 216, 106
+  offset: 15, 4
+  index: -1
+chuansong/chuansongmen/chuansongmen_00017
+  rotate: false
+  xy: 2, 467
+  size: 189, 92
+  orig: 216, 106
+  offset: 15, 4
+  index: -1
+chuansong/chuansongmen/chuansongmen_00018
+  rotate: false
+  xy: 2, 936
+  size: 190, 92
+  orig: 216, 106
+  offset: 14, 4
+  index: -1
+chuansong/chuansongmen/chuansongmen_00019
+  rotate: false
+  xy: 2, 750
+  size: 192, 91
+  orig: 216, 106
+  offset: 12, 5
+  index: -1
+chuansong/lizi/lizi_00000
+  rotate: false
+  xy: 191, 36
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+chuansong/lizi/lizi_00001
+  rotate: false
+  xy: 201, 587
+  size: 28, 40
+  orig: 41, 97
+  offset: 5, 53
+  index: -1
+chuansong/lizi/lizi_00002
+  rotate: false
+  xy: 231, 532
+  size: 34, 53
+  orig: 41, 97
+  offset: 4, 40
+  index: -1
+chuansong/lizi/lizi_00003
+  rotate: false
+  xy: 231, 467
+  size: 35, 63
+  orig: 41, 97
+  offset: 3, 29
+  index: -1
+chuansong/lizi/lizi_00004
+  rotate: false
+  xy: 193, 467
+  size: 36, 72
+  orig: 41, 97
+  offset: 3, 19
+  index: -1
+chuansong/lizi/lizi_00005
+  rotate: false
+  xy: 191, 39
+  size: 36, 80
+  orig: 41, 97
+  offset: 3, 9
+  index: -1
+chuansong/lizi/lizi_00006
+  rotate: false
+  xy: 229, 35
+  size: 31, 84
+  orig: 41, 97
+  offset: 3, 0
+  index: -1
+chuansong/lizi/lizi_00007
+  rotate: false
+  xy: 262, 70
+  size: 19, 49
+  orig: 41, 97
+  offset: 15, 0
+  index: -1

@@ -1,0 +1,33 @@
+fire.png
+size: 1536,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fire0
+  rotate: false
+  xy: 0,0
+  size: 768,512
+  orig: 768,512
+  offset: 0,0
+  index: -1
+fire1
+  rotate: false
+  xy: 768,0
+  size: 768,512
+  orig: 768,512
+  offset: 0,0
+  index: -1
+fire2
+  rotate: false
+  xy: 0,512
+  size: 768,512
+  orig: 768,512
+  offset: 0,0
+  index: -1
+spark
+  rotate: false
+  xy: 768,512
+  size: 768,512
+  orig: 768,512
+  offset: 0,0
+  index: -1

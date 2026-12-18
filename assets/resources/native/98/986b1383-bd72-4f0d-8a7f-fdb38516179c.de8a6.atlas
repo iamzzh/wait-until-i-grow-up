@@ -1,0 +1,13 @@
+
+peach223_motif.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+motif
+  rotate: false
+  xy: 4,4
+  size: 192,184
+  orig: 192,184
+  offset: 0,0
+  index: -1

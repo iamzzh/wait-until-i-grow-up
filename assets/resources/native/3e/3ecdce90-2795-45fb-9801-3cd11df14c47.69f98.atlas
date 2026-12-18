@@ -1,0 +1,104 @@
+
+basic_hit.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2shouji/shouji_14
+  rotate: true
+  xy: 537, 54
+  size: 205, 212
+  orig: 1136, 640
+  offset: 615, 204
+  index: -1
+2shouji/shouji_15
+  rotate: true
+  xy: 518, 766
+  size: 209, 266
+  orig: 1136, 640
+  offset: 612, 190
+  index: -1
+2shouji/shouji_16
+  rotate: false
+  xy: 2, 169
+  size: 231, 266
+  orig: 1136, 640
+  offset: 589, 190
+  index: -1
+2shouji/shouji_17
+  rotate: false
+  xy: 2, 437
+  size: 266, 266
+  orig: 1136, 640
+  offset: 578, 190
+  index: -1
+2shouji/shouji_18
+  rotate: true
+  xy: 250, 721
+  size: 254, 266
+  orig: 1136, 640
+  offset: 584, 190
+  index: -1
+2shouji/shouji_19
+  rotate: false
+  xy: 2, 705
+  size: 246, 270
+  orig: 1136, 640
+  offset: 589, 190
+  index: -1
+2shouji/shouji_20
+  rotate: false
+  xy: 270, 453
+  size: 233, 266
+  orig: 1136, 640
+  offset: 595, 190
+  index: -1
+2shouji/shouji_21
+  rotate: true
+  xy: 270, 219
+  size: 232, 265
+  orig: 1136, 640
+  offset: 598, 190
+  index: -1
+2shouji/shouji_22
+  rotate: false
+  xy: 505, 494
+  size: 244, 225
+  orig: 1136, 640
+  offset: 599, 204
+  index: -1
+2shouji/shouji_23
+  rotate: true
+  xy: 537, 261
+  size: 231, 205
+  orig: 1136, 640
+  offset: 602, 205
+  index: -1
+2shouji/shouji_24
+  rotate: true
+  xy: 744, 289
+  size: 203, 205
+  orig: 1136, 640
+  offset: 616, 205
+  index: -1
+2shouji/shouji_25
+  rotate: true
+  xy: 751, 567
+  size: 197, 199
+  orig: 1136, 640
+  offset: 619, 208
+  index: -1
+2shouji/shouji_26
+  rotate: true
+  xy: 786, 788
+  size: 187, 189
+  orig: 1136, 640
+  offset: 624, 213
+  index: -1
+2shouji/shouji_27
+  rotate: false
+  xy: 250, 718
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1

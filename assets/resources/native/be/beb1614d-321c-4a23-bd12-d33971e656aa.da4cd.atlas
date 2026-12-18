@@ -1,0 +1,41 @@
+
+monster15.png
+size: 420,305
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 2, 2
+  size: 301, 227
+  orig: 301, 227
+  offset: 0, 0
+  index: -1
+face01
+  rotate: true
+  xy: 337, 132
+  size: 87, 67
+  orig: 87, 75
+  offset: 0, 5
+  index: -1
+face02
+  rotate: true
+  xy: 337, 221
+  size: 82, 75
+  orig: 87, 75
+  offset: 3, 0
+  index: -1
+piece01
+  rotate: false
+  xy: 231, 105
+  size: 104, 198
+  orig: 104, 198
+  offset: 0, 0
+  index: -1
+piece02
+  rotate: false
+  xy: 231, 11
+  size: 187, 92
+  orig: 187, 92
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,111 @@
+
+jiesuan.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+normal/cg
+  rotate: true
+  xy: 690, 3
+  size: 170, 162
+  orig: 170, 162
+  offset: 0, 0
+  index: -1
+normal/cg01
+  rotate: true
+  xy: 150, 149
+  size: 241, 178
+  orig: 241, 178
+  offset: 0, 0
+  index: -1
+normal/cg0111
+  rotate: false
+  xy: 620, 418
+  size: 241, 178
+  orig: 241, 178
+  offset: 0, 0
+  index: -1
+normal/cg02
+  rotate: true
+  xy: 330, 149
+  size: 241, 178
+  orig: 241, 178
+  offset: 0, 0
+  index: -1
+normal/cg02 22
+  rotate: true
+  xy: 510, 149
+  size: 241, 178
+  orig: 241, 178
+  offset: 0, 0
+  index: -1
+normal/chenggong
+  rotate: false
+  xy: 150, 2
+  size: 151, 75
+  orig: 151, 75
+  offset: 0, 0
+  index: -1
+normal/di
+  rotate: false
+  xy: 2, 392
+  size: 616, 616
+  orig: 616, 616
+  offset: 0, 0
+  index: -1
+normal/guang
+  rotate: false
+  xy: 620, 598
+  size: 410, 410
+  orig: 410, 410
+  offset: 0, 0
+  index: -1
+normal/sb
+  rotate: true
+  xy: 854, 3
+  size: 170, 162
+  orig: 170, 162
+  offset: 0, 0
+  index: -1
+normal/sb01
+  rotate: true
+  xy: 690, 175
+  size: 241, 178
+  orig: 241, 178
+  offset: 0, 0
+  index: -1
+normal/sb02
+  rotate: false
+  xy: 863, 418
+  size: 241, 178
+  orig: 241, 178
+  offset: 0, 0
+  index: -1
+normal/shan
+  rotate: true
+  xy: 2, 11
+  size: 379, 146
+  orig: 379, 146
+  offset: 0, 0
+  index: -1
+normal/shibai
+  rotate: false
+  xy: 303, 3
+  size: 151, 74
+  orig: 151, 74
+  offset: 0, 0
+  index: -1
+normal/xx
+  rotate: false
+  xy: 456, 36
+  size: 41, 41
+  orig: 41, 41
+  offset: 0, 0
+  index: -1
+normal/zidi
+  rotate: false
+  xy: 150, 79
+  size: 312, 68
+  orig: 312, 68
+  offset: 0, 0
+  index: -1

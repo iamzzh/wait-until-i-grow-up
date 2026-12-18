@@ -1,0 +1,13 @@
+
+tide223_motif.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+motif
+  rotate: false
+  xy: 4,4
+  size: 118,192
+  orig: 118,192
+  offset: 0,0
+  index: -1

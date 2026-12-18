@@ -1,0 +1,111 @@
+
+monster12.png
+size: 691,558
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 161, 346
+  size: 147, 210
+  orig: 147, 210
+  offset: 0, 0
+  index: -1
+cloth01
+  rotate: true
+  xy: 310, 360
+  size: 196, 190
+  orig: 196, 190
+  offset: 0, 0
+  index: -1
+cloth02
+  rotate: true
+  xy: 2, 92
+  size: 210, 173
+  orig: 210, 173
+  offset: 0, 0
+  index: -1
+cloth03
+  rotate: true
+  xy: 502, 245
+  size: 159, 175
+  orig: 159, 175
+  offset: 0, 0
+  index: -1
+firefur01
+  rotate: true
+  xy: 177, 135
+  size: 209, 63
+  orig: 210, 63
+  offset: 1, 0
+  index: -1
+firefur02
+  rotate: true
+  xy: 372, 146
+  size: 61, 140
+  orig: 62, 141
+  offset: 0, 1
+  index: -1
+foot01
+  rotate: false
+  xy: 2, 304
+  size: 157, 252
+  orig: 157, 252
+  offset: 0, 0
+  index: -1
+foot02
+  rotate: true
+  xy: 213, 2
+  size: 131, 208
+  orig: 131, 208
+  offset: 0, 0
+  index: -1
+hand01
+  rotate: false
+  xy: 242, 141
+  size: 128, 203
+  orig: 128, 203
+  offset: 0, 0
+  index: -1
+hand02
+  rotate: true
+  xy: 502, 406
+  size: 150, 184
+  orig: 150, 184
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 2, 12
+  size: 78, 96
+  orig: 78, 96
+  offset: 0, 0
+  index: -1
+leg01
+  rotate: true
+  xy: 100, 21
+  size: 69, 111
+  orig: 69, 111
+  offset: 0, 0
+  index: -1
+leg02
+  rotate: false
+  xy: 423, 23
+  size: 90, 121
+  orig: 90, 121
+  offset: 0, 0
+  index: -1
+shoulder01
+  rotate: true
+  xy: 515, 81
+  size: 162, 174
+  orig: 162, 174
+  offset: 0, 0
+  index: -1
+shoulder02
+  rotate: false
+  xy: 372, 209
+  size: 128, 149
+  orig: 128, 149
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,48 @@
+
+monster38.png
+size: 259,278
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 2, 133
+  size: 143, 164
+  orig: 143, 164
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 3
+  size: 125, 128
+  orig: 125, 128
+  offset: 0, 0
+  index: -1
+leftarm
+  rotate: true
+  xy: 168, 98
+  size: 41, 43
+  orig: 41, 43
+  offset: 0, 0
+  index: -1
+lefthand
+  rotate: true
+  xy: 168, 141
+  size: 135, 78
+  orig: 135, 78
+  offset: 0, 0
+  index: -1
+rightarm
+  rotate: false
+  xy: 213, 111
+  size: 44, 28
+  orig: 44, 28
+  offset: 0, 0
+  index: -1
+righthand
+  rotate: true
+  xy: 129, 2
+  size: 94, 118
+  orig: 94, 118
+  offset: 0, 0
+  index: -1

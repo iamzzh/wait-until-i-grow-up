@@ -1,0 +1,118 @@
+
+monster40.png
+size: 759,457
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 8
+  size: 414, 447
+  orig: 416, 447
+  offset: 2, 0
+  index: -1
+head
+  rotate: true
+  xy: 418, 295
+  size: 160, 180
+  orig: 162, 180
+  offset: 0, 0
+  index: -1
+spark1-1
+  rotate: false
+  xy: 508, 9
+  size: 97, 98
+  orig: 99, 99
+  offset: 1, 0
+  index: -1
+spark1-2
+  rotate: false
+  xy: 607, 21
+  size: 70, 86
+  orig: 99, 99
+  offset: 4, 5
+  index: -1
+spark1-3
+  rotate: false
+  xy: 696, 147
+  size: 59, 48
+  orig: 99, 99
+  offset: 7, 7
+  index: -1
+spark2-1
+  rotate: true
+  xy: 713, 197
+  size: 63, 43
+  orig: 64, 45
+  offset: 1, 1
+  index: -1
+spark2-2
+  rotate: false
+  xy: 696, 115
+  size: 55, 30
+  orig: 64, 45
+  offset: 8, 5
+  index: -1
+spark2-3
+  rotate: false
+  xy: 607, 2
+  size: 30, 17
+  orig: 64, 45
+  offset: 28, 7
+  index: -1
+spark3-1
+  rotate: true
+  xy: 600, 209
+  size: 104, 111
+  orig: 105, 113
+  offset: 1, 1
+  index: -1
+spark3-2
+  rotate: false
+  xy: 593, 109
+  size: 101, 98
+  orig: 105, 113
+  offset: 3, 12
+  index: -1
+spark3-3
+  rotate: true
+  xy: 418, 7
+  size: 100, 88
+  orig: 105, 113
+  offset: 4, 21
+  index: -1
+spark4-1
+  rotate: false
+  xy: 679, 39
+  size: 70, 68
+  orig: 72, 70
+  offset: 1, 1
+  index: -1
+spark4-2
+  rotate: true
+  xy: 713, 262
+  size: 51, 44
+  orig: 72, 70
+  offset: 9, 23
+  index: -1
+spark4-3
+  rotate: false
+  xy: 639, 3
+  size: 16, 16
+  orig: 72, 70
+  offset: 18, 32
+  index: -1
+tail01
+  rotate: true
+  xy: 418, 122
+  size: 171, 173
+  orig: 172, 173
+  offset: 0, 0
+  index: -1
+tail02
+  rotate: false
+  xy: 600, 315
+  size: 143, 140
+  orig: 143, 140
+  offset: 0, 0
+  index: -1

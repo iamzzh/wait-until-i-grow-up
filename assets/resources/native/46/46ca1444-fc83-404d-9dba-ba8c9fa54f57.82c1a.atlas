@@ -1,0 +1,104 @@
+
+basic_hit_moon222.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2shouji/shouji_14
+  rotate: true
+  xy: 268,27
+  size: 102,106
+  orig: 568,320
+  offset: 308,102
+  index: -1
+2shouji/shouji_15
+  rotate: true
+  xy: 259,383
+  size: 104,133
+  orig: 568,320
+  offset: 306,95
+  index: -1
+2shouji/shouji_16
+  rotate: false
+  xy: 1,84
+  size: 116,133
+  orig: 568,320
+  offset: 294,95
+  index: -1
+2shouji/shouji_17
+  rotate: false
+  xy: 1,218
+  size: 133,133
+  orig: 568,320
+  offset: 289,95
+  index: -1
+2shouji/shouji_18
+  rotate: true
+  xy: 125,360
+  size: 127,133
+  orig: 568,320
+  offset: 292,95
+  index: -1
+2shouji/shouji_19
+  rotate: false
+  xy: 1,352
+  size: 123,135
+  orig: 568,320
+  offset: 294,95
+  index: -1
+2shouji/shouji_20
+  rotate: false
+  xy: 135,226
+  size: 116,133
+  orig: 568,320
+  offset: 298,95
+  index: -1
+2shouji/shouji_21
+  rotate: true
+  xy: 135,110
+  size: 116,132
+  orig: 568,320
+  offset: 299,95
+  index: -1
+2shouji/shouji_22
+  rotate: false
+  xy: 252,247
+  size: 122,112
+  orig: 568,320
+  offset: 300,102
+  index: -1
+2shouji/shouji_23
+  rotate: true
+  xy: 268,130
+  size: 116,102
+  orig: 568,320
+  offset: 301,102
+  index: -1
+2shouji/shouji_24
+  rotate: true
+  xy: 372,144
+  size: 102,102
+  orig: 568,320
+  offset: 308,102
+  index: -1
+2shouji/shouji_25
+  rotate: true
+  xy: 376,284
+  size: 98,100
+  orig: 568,320
+  offset: 310,104
+  index: -1
+2shouji/shouji_26
+  rotate: true
+  xy: 393,394
+  size: 94,94
+  orig: 568,320
+  offset: 312,106
+  index: -1
+2shouji/shouji_27
+  rotate: false
+  xy: 125,359
+  size: 0,0
+  orig: 0,0
+  offset: 0,0
+  index: -1
