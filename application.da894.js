@@ -16,7 +16,7 @@ System.register([], function (_export, _context) {
         function Application() {
           _classCallCheck(this, Application);
 
-          this.settingsPath = 'src/settings.8a167.json';
+          this.settingsPath = 'src/settings.b8a6c.json';
           this.showFPS = false;
         }
 
