@@ -37,7 +37,9 @@
 
 </head>
 <body>
-  <style>#grow-startup{position:fixed;inset:0;z-index:9999;background:#1d4641 url(startup.jpg) center/cover no-repeat;pointer-events:none}#grow-startup:after{content:'';position:absolute;left:20%;right:20%;bottom:8%;height:4px;background:linear-gradient(90deg,#b3e69c 0 30%,#244b46 30%);animation:grow-load 1.6s ease-in-out infinite alternate}@keyframes grow-load{to{opacity:.55}}@media(min-aspect-ratio:3/5){#grow-startup{background-size:auto 100%}}</style>
+  <style>#grow-portrait-frame,#grow-page-cover{display:none}#grow-startup{position:fixed;inset:0;z-index:9999;background:#1d4641 url(startup.jpg) center/cover no-repeat;pointer-events:none}#grow-startup:after{content:'';position:absolute;left:20%;right:20%;bottom:8%;height:4px;background:linear-gradient(90deg,#b3e69c 0 30%,#244b46 30%);animation:grow-load 1.6s ease-in-out infinite alternate}@keyframes grow-load{to{opacity:.55}}@media(min-aspect-ratio:3/5){#grow-startup{background-size:auto 100%}}@media(min-aspect-ratio:9/16){html,body{width:100%;height:100%;overflow:hidden;background:#122220}body{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:transparent}#grow-page-cover{display:block;position:fixed;inset:0;z-index:2;pointer-events:none;background:radial-gradient(circle at 50% 45%,rgba(41,78,69,.18),transparent 50%),linear-gradient(90deg,rgba(5,17,17,.82),rgba(15,43,39,.32) 28%,rgba(15,43,39,.32) 72%,rgba(5,17,17,.82)),url(startup.jpg) center/cover no-repeat;filter:blur(22px) brightness(.42) saturate(.78);-webkit-mask-image:linear-gradient(to right,#000 0,#000 calc(50% - 28.125vh),transparent calc(50% - 28.125vh),transparent calc(50% + 28.125vh),#000 calc(50% + 28.125vh),#000 100%);mask-image:linear-gradient(to right,#000 0,#000 calc(50% - 28.125vh),transparent calc(50% - 28.125vh),transparent calc(50% + 28.125vh),#000 calc(50% + 28.125vh),#000 100%)}#GameDiv{position:relative;z-index:1}#grow-portrait-frame{display:block;position:fixed;left:50%;top:50%;z-index:9000;width:min(100vw,56.25vh);height:min(100vh,177.7778vw);transform:translate(-50%,-50%);pointer-events:none;box-shadow:0 0 0 1px rgba(229,199,132,.32),0 22px 72px rgba(0,0,0,.62)}#grow-startup{left:50%;top:50%;right:auto;bottom:auto;width:min(100vw,56.25vh);height:min(100vh,177.7778vw);transform:translate(-50%,-50%);background-size:cover}#grow-startup:after{left:20%;right:20%}}</style>
+  <div id="grow-page-cover" aria-hidden="true"></div>
+  <div id="grow-portrait-frame" aria-hidden="true"></div>
   <div id="grow-startup" aria-label="正在进入游戏"></div>
   <div id="GameDiv" cc_exact_fit_screen="true">
       <div id="Cocos3dGameContainer">
@@ -56,7 +58,7 @@
 <script src="src/import-map.e7641.json" type="systemjs-importmap" charset="utf-8"> </script>
 
 <script>
-    System.import('./index.99b9a.js').catch(function(err) { console.error(err); })
+    System.import('./index.73ca8.js').catch(function(err) { console.error(err); })
 </script>
 
 </body>
