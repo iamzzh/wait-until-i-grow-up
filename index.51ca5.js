@@ -1,4 +1,4 @@
-System.register(["./application.da894.js"], function (_export, _context) {
+System.register(["./application.35533.js"], function (_export, _context) {
   "use strict";
 
   var Application, canvas, $p, bcr, application;
@@ -8,8 +8,8 @@ System.register(["./application.da894.js"], function (_export, _context) {
   }
 
   return {
-    setters: [function (_applicationDa894Js) {
-      Application = _applicationDa894Js.Application;
+    setters: [function (_application35533Js) {
+      Application = _application35533Js.Application;
     }],
     execute: function () {
       canvas = document.getElementById('GameCanvas');
